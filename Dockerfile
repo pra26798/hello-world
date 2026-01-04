@@ -2,5 +2,5 @@
 From tomcat:8-jre8 
 
 # Maintainer 
-MAINTAINER "devendramauryamr33@gmail.com" 
-COPY ./webapp.war /usr/local/tomcat/webapps
+MAINTAINER "pra26798@gmail.com" 
+COPY webapp/target/webapp.war /usr/local/tomcat/webapps
